@@ -1,8 +1,7 @@
 name = "cf-magpie"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
-# 替换为你的 Cloudflare Account ID
-account_id = "YOUR_ACCOUNT_ID"
+account_id = "a649ad11dbbd91c7d5a68cdf5af10f9e"
 workers_dev = true
 
 [observability]
@@ -23,7 +22,7 @@ database_name = "cf-magpie"
 database_id = "YOUR_D1_DATABASE_ID"
 
 [vars]
-CF_ACCOUNT_ID = "YOUR_ACCOUNT_ID"
+CF_ACCOUNT_ID = "a649ad11dbbd91c7d5a68cdf5af10f9e"
 AI_GATEWAY_ID = "magpie"
 DEFAULT_MODEL = "fast"
 # 说明：首次加载时以下 PROVIDERS / ROUTES / GATEWAY_KEYS 会引导写入 KV 的 config，
@@ -31,10 +30,10 @@ DEFAULT_MODEL = "fast"
 PROVIDERS = '''
 [
   {"id":"workers-ai","protocol":"workers-ai","models":["@cf/qwen/qwen2.5-coder-32b-instruct","@cf/qwen/qwen3.8-27b","@cf/meta/llama-4-scout-17b-16e-instruct","@cf/baai/bge-m3","@cf/black-forest-labs/flux-1-schnell","@cf/deepgram/aura-1"],"keyStrategy":"order"},
-  {"id":"openai","protocol":"openai","baseUrl":"https://gateway.ai.cloudflare.com/v1/YOUR_ACCOUNT_ID/magpie/openai","apiKeyEnv":"OPENAI_API_KEY","models":"*","keyStrategy":"order"},
-  {"id":"anthropic","protocol":"anthropic","baseUrl":"https://gateway.ai.cloudflare.com/v1/YOUR_ACCOUNT_ID/magpie/anthropic","apiKeyEnv":"ANTHROPIC_API_KEY","models":"*","keyStrategy":"order"},
-  {"id":"google","protocol":"gemini","baseUrl":"https://gateway.ai.cloudflare.com/v1/YOUR_ACCOUNT_ID/magpie/google-ai-studio","apiKeyEnv":"GEMINI_API_KEY","models":"*","keyStrategy":"order"},
-  {"id":"deepseek","protocol":"openai","baseUrl":"https://gateway.ai.cloudflare.com/v1/YOUR_ACCOUNT_ID/magpie/deepseek","apiKeyEnv":"DEEPSEEK_API_KEY","models":"*","keyStrategy":"order"},
+  {"id":"openai","protocol":"openai","baseUrl":"https://gateway.ai.cloudflare.com/v1/a649ad11dbbd91c7d5a68cdf5af10f9e/magpie/openai","apiKeyEnv":"OPENAI_API_KEY","models":"*","keyStrategy":"order"},
+  {"id":"anthropic","protocol":"anthropic","baseUrl":"https://gateway.ai.cloudflare.com/v1/a649ad11dbbd91c7d5a68cdf5af10f9e/magpie/anthropic","apiKeyEnv":"ANTHROPIC_API_KEY","models":"*","keyStrategy":"order"},
+  {"id":"google","protocol":"gemini","baseUrl":"https://gateway.ai.cloudflare.com/v1/a649ad11dbbd91c7d5a68cdf5af10f9e/magpie/google-ai-studio","apiKeyEnv":"GEMINI_API_KEY","models":"*","keyStrategy":"order"},
+  {"id":"deepseek","protocol":"openai","baseUrl":"https://gateway.ai.cloudflare.com/v1/a649ad11dbbd91c7d5a68cdf5af10f9e/magpie/deepseek","apiKeyEnv":"DEEPSEEK_API_KEY","models":"*","keyStrategy":"order"},
   {"id":"pollinations","protocol":"openai","baseUrl":"https://text.pollinations.ai/openai","models":["openai-fast"],"keys":[],"keyless":true,"keyStrategy":"order"}
 ]
 '''
