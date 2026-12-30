@@ -14,12 +14,12 @@ globs = ["**/*.html", "**/*.client.js"]
 
 [[kv_namespaces]]
 binding = "KV"
-id = "YOUR_KV_NAMESPACE_ID"
+id = "f954f9fe1717476a961d43f8ffeb3c21"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "cf-magpie"
-database_id = "YOUR_D1_DATABASE_ID"
+database_id = "b309d69b-add5-44b5-ade1-003c9111b04e"
 
 [vars]
 CF_ACCOUNT_ID = "a649ad11dbbd91c7d5a68cdf5af10f9e"
